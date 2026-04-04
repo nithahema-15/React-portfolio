@@ -25,6 +25,15 @@ export default function Projects() {
       output:"https://question-bot-kappa.vercel.app/",
       image: "/questionbot.jpeg",
     },
+    {
+      title:"Instagram Clone" ,
+      desc: "Instagram clone built with React and Tailwind CSS.",
+      tech: ["React", "Tailwind CSS","Vite"],
+      code: "https://github.com/nithahema-15/insta",
+      output:"https://insta-kappa-three.vercel.app/",
+      image: "/image.png",
+    },
+    
   ];
 
   return (
